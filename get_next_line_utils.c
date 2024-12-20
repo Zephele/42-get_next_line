@@ -6,13 +6,13 @@
 /*   By: ratanaka <ratanaka@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/14 14:17:03 by ratanaka          #+#    #+#             */
-/*   Updated: 2024/12/16 14:55:47 by ratanaka         ###   ########.fr       */
+/*   Updated: 2024/12/20 14:57:22 by ratanaka         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "get_next_line.h"
 
-char	*ft_strdup(const char *s)
+static char	*ft_strdup(const char *s)
 {
 	char	*s_copy;
 	size_t	i;
